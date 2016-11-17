@@ -4,6 +4,8 @@ Welcome to the Call-With-a-Buddy wiki!
 What's the goal of this phone app? 
 Making phone calls and attending town hall meetings are two of the most effective ways of reaching out to your representatives. However, we're unlikely to find the time to do that by ourselves, and it can be intimidating to talk to a Congressperson - even if you only reach a staffer. So why not make this social? Team up with 1 buddy (more than 1 on the call may be too chaotic) and when you're in the same room, Call With a Buddy app will connect you to your local representative and you can have a conversation or just rant about an issue that you are passionate about. 
 
+As a user: when I am in the same room with my buddy, I can open up the Call With a Buddy app on my phone and input my zip code. Then I should be taken to a screen with my representative's information and an option to make a virtual phone call. A script will be displayed beforehand and can be displayed on the buddy's phone. 
+
 ## Sky in the Pie Wishlist: 
 Android and iPhone capatiblity. I'm thinking React Native (https://facebook.github.io/react-native/) for this phone app. No, I don't know any React. 
 
